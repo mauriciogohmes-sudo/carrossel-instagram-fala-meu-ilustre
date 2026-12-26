@@ -1,0 +1,6 @@
+# Gerados por render.js
+slide-*.jpg
+previa.png
+carrossel.pdf
+node_modules/
+.env*
